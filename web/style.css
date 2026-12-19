@@ -1,0 +1,1 @@
+body{font:1rem system-ui,sans-serif;background:#eef3f0;color:#16352e;margin:0}main{max-width:760px;margin:auto;padding:2rem 1rem}h1{font-size:clamp(2rem,6vw,3.5rem)}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border:1px solid #b6c9c1;padding:1rem;border-radius:.5rem}input{display:block;width:min(100%,28rem)}
