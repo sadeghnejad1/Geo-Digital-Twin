@@ -1,6 +1,13 @@
 # Geo-Digital Twin
 
+[![Python checks](https://github.com/sadeghnejad1/Geo-Digital-Twin/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sadeghnejad1/Geo-Digital-Twin/actions/workflows/ci.yml) [![Releases](https://img.shields.io/github/v/release/sadeghnejad1/Geo-Digital-Twin)](https://github.com/sadeghnejad1/Geo-Digital-Twin/releases)
+
 A minimal local sensor playback API and interactive vegetation-scenario dashboard. All data is synthetic.
+
+## Example output
+
+![Actual demonstration output from the bundled synthetic sample](docs/demo.svg)
+
 
 ## Start the dashboard
 
